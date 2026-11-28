@@ -1,0 +1,3 @@
+# Supplemental OPS learning — bounded transport probe (2026-11-29)
+
+Diagnostic branch only; not production evidence or canonical authority. Prior full-file Contents and Git blob writes failed with transport errors; root cause unknown. Public reports https://github.com/github/github-mcp-server/issues/3547 and https://github.com/github/github-mcp-server/issues/3603 describe payload limits and duplication, not proof of this connector's cause. Correction: preserve canonical bytes and test a small independent blob/tree/commit, verify exact readback and compare all changed paths before ref update. Retry large writes only with verified changed transport capability. No production or promotion authority is granted.
