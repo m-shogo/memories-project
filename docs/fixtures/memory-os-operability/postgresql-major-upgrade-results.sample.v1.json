@@ -1,7 +1,7 @@
 {
   "schemaVersion": "memory-os-postgresql-major-upgrade-results.v1",
-  "commitSha": "aa7075d7f049f58d97248acdfee227442f61e64c",
-  "generatedAt": "2026-12-03T08:02:08.425091Z",
+  "commitSha": "c568b64010d5a58dd4837c5934e25df6dbf4215d",
+  "generatedAt": "2026-12-09T21:31:43.058744Z",
   "environment": {
     "mode": "EPHEMERAL_DOCKER_POSTGRESQL_16_TO_17_LOGICAL_FORWARD_RESTORE",
     "productionEvidence": false,
@@ -12,14 +12,14 @@
   },
   "scenario": {
     "scenarioId": "postgresql-16-to-17-logical-forward-upgrade",
-    "startedAt": "2026-12-03T08:01:53Z",
-    "completedAt": "2026-12-03T08:02:08Z",
-    "durationSeconds": 15,
+    "startedAt": "2026-12-09T21:31:26Z",
+    "completedAt": "2026-12-09T21:31:43Z",
+    "durationSeconds": 17,
     "sourceMajor": 16,
     "targetMajor": 17,
     "migrationFilesAppliedPerDatabase": 11,
     "sqlIntegrationTestsExecutedOnTarget": 11,
-    "dumpBytes": 7286,
+    "dumpBytes": 7284,
     "schemaAuthorityFingerprintSha256": "93e98f812ae53808f4131339f2d2d1f39ff373f338bd3196c7af993941f34f84",
     "assertions": {
       "sourceMajor": 16,
