@@ -1,19 +1,19 @@
 {
   "schemaVersion": "memory-os-validator-diagnostic.v1",
   "workflow": "chaos-and-failure-drills",
-  "sourceCommitSha": "f8faff47d671131004ea17f583385ab9b1492fe7",
+  "sourceCommitSha": "5b0a55e322463c5044f3d15e979e93f1fea333b3",
   "result": "PASS",
-  "generatedAt": "2026-12-12T09:53:47.792191Z",
+  "generatedAt": "2026-12-13T07:42:50.667418Z",
   "scenarios": [
     {
       "scenarioId": "api-graceful-interruption-drain",
       "exitCode": 0,
-      "output": "go: downloading github.com/jackc/pgx/v5 v5.7.6\ngo: downloading github.com/jackc/puddle/v2 v2.2.2\ngo: downloading github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761\ngo: downloading github.com/jackc/pgpassfile v1.0.0\ngo: downloading golang.org/x/crypto v0.37.0\ngo: downloading golang.org/x/text v0.24.0\ngo: downloading golang.org/x/sync v0.13.0\nok  \tgithub.com/m-shogo/memories-project/services/import-api/internal/httpserver\t0.145s\n"
+      "output": "go: downloading github.com/jackc/pgx/v5 v5.7.6\ngo: downloading github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761\ngo: downloading github.com/jackc/pgpassfile v1.0.0\ngo: downloading golang.org/x/crypto v0.37.0\ngo: downloading golang.org/x/text v0.24.0\ngo: downloading github.com/jackc/puddle/v2 v2.2.2\ngo: downloading golang.org/x/sync v0.13.0\nok  \tgithub.com/m-shogo/memories-project/services/import-api/internal/httpserver\t0.142s\n"
     },
     {
       "scenarioId": "parser-restart-after-protocol-failure",
       "exitCode": 0,
-      "output": "ok  \tgithub.com/m-shogo/memories-project/services/import-api/internal/parsersup\t0.081s\n"
+      "output": "ok  \tgithub.com/m-shogo/memories-project/services/import-api/internal/parsersup\t0.195s\n"
     }
   ],
   "containsSecrets": false,
