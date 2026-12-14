@@ -1,7 +1,7 @@
 {
   "schemaVersion": "memory-os-validator-diagnostic.v1",
   "workflow": "incident-control-exercise",
-  "sourceCommitSha": "ed9c365cc0b671173c441c7e3ca038b9ee931a93",
+  "sourceCommitSha": "2a104d0f428b2704c7e9d055f03a1707f808aa3e",
   "result": "PASS",
   "exitCode": 0,
   "validationResult": "PASS",
