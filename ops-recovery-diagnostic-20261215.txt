@@ -1,0 +1,1 @@
+Non-production isolated Git object round-trip probe; no readiness or evidence authority.
