@@ -1,0 +1,1 @@
+OPS recovery diagnostic 2026-12-17: isolated Git object readback; not production evidence.
