@@ -1,7 +1,7 @@
 {
   "schemaVersion": "memory-os-chaos-failure-drill-results.v1",
-  "commitSha": "df7e3bae447e2442346a91cfb83b14549184220a",
-  "generatedAt": "2026-12-17T22:26:35.473264Z",
+  "commitSha": "db3d64807a48a52f829a9674f0c1b4c87e03fa4f",
+  "generatedAt": "2026-12-18T22:24:08.732283Z",
   "environment": {
     "mode": "GITHUB_ACTIONS_UBUNTU_LINUX",
     "productionEvidence": false,
@@ -14,14 +14,14 @@
       "result": "PASS",
       "integrityResult": "PASS",
       "exitCode": 0,
-      "durationSeconds": 11.117764
+      "durationSeconds": 10.13225
     },
     {
       "scenarioId": "parser-restart-after-protocol-failure",
       "result": "PASS",
       "integrityResult": "PASS",
       "exitCode": 0,
-      "durationSeconds": 0.62982
+      "durationSeconds": 0.256714
     },
     {
       "scenarioId": "database-loss-or-failover",
