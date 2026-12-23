@@ -1,7 +1,7 @@
 {
   "schemaVersion": "memory-os-parser-inflight-cancellation-results.v1",
-  "commitSha": "a29e1616954a986bf542c356468f40f340495c2e",
-  "generatedAt": "2026-12-22T02:23:38.563028Z",
+  "commitSha": "1a8073161d07a37b72a3341f6aa65642b98654cb",
+  "generatedAt": "2026-12-23T00:44:45.494981Z",
   "environment": {
     "mode": "GITHUB_ACTIONS_UBUNTU_LINUX",
     "productionEvidence": false,
@@ -11,7 +11,7 @@
   "result": "PASS",
   "integrityResult": "PASS",
   "exitCode": 0,
-  "durationSeconds": 0.285454,
+  "durationSeconds": 0.303562,
   "assertions": {
     "workerFrameObservedBeforeCancel": true,
     "spoolDataObservedBeforeCancel": true,
