@@ -1,12 +1,12 @@
 {
   "schemaVersion": "memory-os-validator-diagnostic.v1",
   "workflow": "parser-inflight-cancellation",
-  "sourceCommitSha": "360774cf6bf29503b49ae4cc51ffe61dd0aa0908",
+  "sourceCommitSha": "c7327ea50963dc5eb63118c4c1e7787d58e2916a",
   "result": "PASS",
   "exitCode": 0,
-  "durationSeconds": 0.27158,
-  "cancellationLatencyMilliseconds": 0,
-  "output": "=== RUN   TestSupervisorCancelsStartedWorkerPromptly\n    inflight_cancellation_drill_linux_test.go:63: MEMORY_OS_CANCELLATION_LATENCY_MS=0\n--- PASS: TestSupervisorCancelsStartedWorkerPromptly (0.06s)\nPASS\nok  \tgithub.com/m-shogo/memories-project/services/import-api/internal/parsersup\t0.064s\n",
+  "durationSeconds": 0.34102,
+  "cancellationLatencyMilliseconds": 1,
+  "output": "=== RUN   TestSupervisorCancelsStartedWorkerPromptly\n    inflight_cancellation_drill_linux_test.go:63: MEMORY_OS_CANCELLATION_LATENCY_MS=1\n--- PASS: TestSupervisorCancelsStartedWorkerPromptly (0.15s)\nPASS\nok  \tgithub.com/m-shogo/memories-project/services/import-api/internal/parsersup\t0.157s\n",
   "containsSecrets": false,
   "productionEvidence": false
 }
